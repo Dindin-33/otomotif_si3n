@@ -1,0 +1,69 @@
+/* RESET BODY */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* HOME SECTION */
+#home {
+  margin: 0;
+  padding: 0;
+}
+
+/* NAVBAR DI ATAS SLIDER */
+.navbar {
+  background: rgba(0,0,0,0.6); 
+}
+
+#homeCarousel,
+#homeCarousel .carousel-inner,
+#homeCarousel .carousel-item {
+  height: 100vh;
+}
+
+#homeCarousel .carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+/* SUBMENU */
+.dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu > .dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  margin-left: 0.1rem;
+}
+
+.dropdown-submenu.show > .dropdown-menu {
+  display: block;
+}
+
+
+.card-img-top {
+  height: 200px;        /* tinggi seragam */
+  object-fit: contain; /* gambar utuh, tidak kepotong */
+  padding: 10px;
+}
+
+@media (max-width: 768px) {
+  #homeCarousel,
+  #homeCarousel .carousel-inner,
+  #homeCarousel .carousel-item {
+    height: 60vh;
+  }
+
+  #homeCarousel .carousel-item img {
+    object-fit: contain !important;
+    height: 100%;
+    width: 100%;
+  }
+}
+
